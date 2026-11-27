@@ -1,0 +1,4 @@
+check,value,limit,status
+max_constraint_violation,0.000000000000,1e-6,OK
+max_binary_violation,0.000000000000,1e-6,OK
+objective_recomputed_vs_solver,0.000000000000,1e-6,OK

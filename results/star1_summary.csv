@@ -1,0 +1,4 @@
+formulation,mean_gap_percent,mean_nodes,mean_lp_iterations,mean_time_sec,max_objective_diff
+weak,2.485,5.273,455.273,0.442412,0.000000000
+oversized,59.194,110.091,5120.545,1.268639,0.000000000
+strong,1.707,4.909,571.091,0.554552,0.000000000

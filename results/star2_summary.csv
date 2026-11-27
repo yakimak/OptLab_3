@@ -1,0 +1,11 @@
+metric,value
+stochastic_objective,6017.29
+ev_expected_cost,7651.74
+perfect_info_expected_cost,5158.66
+VSS,1634.45
+EVPI,858.63
+stochastic_opened,Кандидат C1; Кандидат C2; Кандидат C3; Кандидат C4; Кандидат C6
+ev_opened,Кандидат C1; Кандидат C2; Кандидат C3; Кандидат C4
+penalty_per_unit,100.00
+nodes,1
+lp_iterations,53

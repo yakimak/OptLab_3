@@ -27,36 +27,36 @@ Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristi
 Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
 
  J       0       0         0   0.00%   -inf            6899.2             Large        0      0      0         0     0.0s
- S       0       0         0   0.00%   0               5712.019474      100.00%        0      0      0         0     0.0s
- R       0       0         0   0.00%   4854.124737     5672.3            14.42%        0      0      0        29     0.0s
- S       0       0         0   0.00%   4896.914844     4986.787186        1.80%       65      5      0        38     0.0s
- L       0       0         0   0.00%   4898.596231     4959.85            1.23%       65      5      2        42     0.0s
+ S       0       0         0   0.00%   0               5712.019474      100.00%        0      0      0         0     0.1s
+ R       0       0         0   0.00%   4854.124737     5672.3            14.42%        0      0      0        29     0.1s
+ S       0       0         0   0.00%   4896.914844     4986.787186        1.80%       65      5      0        38     0.1s
+ L       0       0         0   0.00%   4898.596231     4959.85            1.23%       65      5      2        42     0.2s
 
 33.3% inactive integer columns, restarting
 Model after restart has 45 rows, 44 cols (4 bin., 0 int., 0 impl., 40 cont., 0 dom.fix.), and 148 nonzeros
 
-         0       0         0   0.00%   4900.722727     4959.85            1.19%        2      0      0        64     0.1s
-         0       0         0   0.00%   4900.722727     4959.85            1.19%        2      2      0        70     0.1s
+         0       0         0   0.00%   4900.722727     4959.85            1.19%        2      0      0        64     0.2s
+         0       0         0   0.00%   4900.722727     4959.85            1.19%        2      2      0        70     0.2s
 
 25.0% inactive integer columns, restarting
 Model after restart has 37 rows, 43 cols (3 bin., 0 int., 0 impl., 40 cont., 0 dom.fix.), and 131 nonzeros
 
-         0       0         0   0.00%   4902.42619      4959.85            1.16%        4      0      0        80     0.1s
-         0       0         0   0.00%   4902.42619      4959.85            1.16%        4      4      0        88     0.1s
-         1       0         1 100.00%   4959.85         4959.85            0.00%       36      8      2       131     0.1s
+         0       0         0   0.00%   4902.42619      4959.85            1.16%        4      0      0        80     0.3s
+         0       0         0   0.00%   4902.42619      4959.85            1.16%        4      4      0        88     0.3s
+         1       0         1 100.00%   4959.85         4959.85            0.00%       36      8      2       131     0.4s
 
 Solving report
   Status            Optimal
   Primal bound      4959.85
   Dual bound        4959.85
   Gap               0% (tolerance: 0.01%)
-  P-D integral      0.00444395511793
+  P-D integral      0.0164776049938
   Solution status   feasible
                     4959.85 (objective)
                     0 (bound viol.)
                     0 (int. viol.)
                     0 (row viol.)
-  Timing            0.10
+  Timing            0.37
   Max sub-MIP depth 1
   Nodes             1
   Repair LPs        0

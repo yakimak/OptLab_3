@@ -1,0 +1,11 @@
+mode,check,value,limit,status
+min_unmet,demand_violation,0.000000000000,1e-6,OK
+min_unmet,capacity_violation,0.000000000000,1e-6,OK
+min_unmet,binary_violation,0.000000000000,1e-6,OK
+min_cost_given_unmet,demand_violation,0.000000000000,1e-6,OK
+min_cost_given_unmet,capacity_violation,0.000000000000,1e-6,OK
+recovery,demand_violation,0.000000000000,1e-6,OK
+recovery,capacity_violation,0.000000000000,1e-6,OK
+recovery,expansion_violation,0.000000000000,1e-6,OK
+recovery,binary_violation,0.000000000000,1e-6,OK
+recovery,unmet_after_recovery,0.000000000000,1e-6,OK

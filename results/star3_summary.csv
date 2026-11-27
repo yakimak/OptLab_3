@@ -1,0 +1,4 @@
+mode,status,objective,total_unmet,total_expansion,opened,fixed_cost,transport_cost,expansion_cost
+min_unmet,0,53.000,53.000,0,Кандидат C2; Кандидат C3; Кандидат C4; Кандидат C5; Кандидат C6,,,
+min_cost_given_unmet,0,6063.410,53.000,0,Кандидат C2; Кандидат C3; Кандидат C4; Кандидат C5; Кандидат C6,4150.000,1913.410,0
+recovery,0,6804.145,0.000,133.000,Кандидат C2; Кандидат C3; Кандидат C4; Кандидат C6,3300.000,2174.145,1330.000
